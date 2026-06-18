@@ -14,7 +14,6 @@ public class AnalisadorCriptográficoDeTexto {
         System.out.println("A frase NÃO começa com a letra 'A'.");
         }
     String fraseModificada = textoRecebido.replaceAll("(?i)[aeiou]", "*");
-
         System.out.println("Frase modificada: " + fraseModificada);
     }
 }
